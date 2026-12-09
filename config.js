@@ -1,0 +1,52 @@
+// Edit salon details in this single CONFIG object. Unverified values are clearly marked.
+const CONFIG = {
+  name: "La Vie Beauty Salon",
+  tagline: "A little time for you.",
+  address: "6 Strydom St, Modimolle, Limpopo, South Africa",
+  phone: "+27 81 806 2325",
+  whatsapp: "27818062325",
+  googleRating: 4.8,
+  googleReviewCount: 56,
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=La+Vie+Beauty+Salon%2C+6+Strydom+St%2C+Modimolle%2C+South+Africa",
+  facebookUrl: "https://www.facebook.com/laviebeautyS/",
+  // Public Fresha listing hours; confirm with the salon before publication.
+  hoursSourceNote: "Hours shown on a public Fresha listing; confirm directly with the salon.",
+  hours: [
+    { day: "Monday", open: "08:00", close: "17:00" },
+    { day: "Tuesday", open: "08:00", close: "17:00" },
+    { day: "Wednesday", open: "08:00", close: "17:00" },
+    { day: "Thursday", open: "08:00", close: "17:00" },
+    { day: "Friday", open: "08:00", close: "17:00" },
+    { day: "Saturday", open: "08:00", close: "12:00" },
+    { day: "Sunday", open: "08:00", close: "12:00" }
+  ],
+  services: [
+    { name: "Gel nails", category: "Nails", duration: null, price: null },
+    { name: "Gel toes", category: "Nails", duration: null, price: null },
+    { name: "Pedicures", category: "Nails", duration: null, price: null },
+    { name: "Lash extensions", category: "Lashes", duration: null, price: null },
+    { name: "Lash lift", category: "Lashes", duration: null, price: null },
+    { name: "Permanent makeup", category: "Permanent makeup", duration: null, price: null },
+    { name: "Nu-tan", category: "Tanning", duration: null, price: null },
+    { name: "Facials", category: "Facials", duration: null, price: null },
+    { name: "Piercings", category: "Piercings", duration: null, price: null },
+    { name: "Eyebrow tinting", category: "Brows", duration: null, price: null },
+    { name: "Eyebrow wax", category: "Brows", duration: null, price: null }
+  ],
+  galleryImages: [
+    "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=75",
+    "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=75"
+  ],
+  aboutText: "[OWNER: Add a short first-person story about the salon, its beginnings and the care you want every guest to feel.]",
+  bookingNotePlaceholder: "Anything you’d like us to know? (optional)",
+  footerCredit: "Website by Kasi Sites · 066 424 0595",
+  featuredServices: ["Gel nails", "Lash extensions", "Facials"]
+};
+window.CONFIG = CONFIG;
